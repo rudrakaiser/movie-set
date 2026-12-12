@@ -90,3 +90,115 @@ a { color: inherit; text-decoration: none; }
   .footer-inner p { max-width:155px; text-align:right; line-height:1.5; }
 }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; } }
+
+/* ------------------------------------------------------------------- (for popup - updated) */
+
+/* ==============================
+   WELCOME POPUP
+================================ */
+
+.welcome-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.welcome-modal.closing {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.welcome-popup {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 42px 28px;
+  text-align: center;
+  background: #191b20;
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+  animation: welcome-appear 0.35s ease;
+}
+
+.welcome-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 25px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.welcome-close:hover {
+  background: rgba(167, 139, 250, 0.3);
+  transform: rotate(90deg);
+}
+
+.welcome-icon {
+  font-size: 42px;
+  margin-bottom: 14px;
+}
+
+.welcome-popup h2 {
+  margin: 0 0 14px;
+  font-size: 25px;
+  color: #a78bfa;
+}
+
+.welcome-popup p {
+  margin: 0;
+  color: #d1d1d8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@keyframes welcome-appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .welcome-popup {
+    max-width: 100%;
+    padding: 38px 22px;
+    border-radius: 16px;
+  }
+
+  .welcome-popup h2 {
+    font-size: 22px;
+  }
+
+  .welcome-popup p {
+    font-size: 13px;
+  }
+
+  .welcome-icon {
+    font-size: 36px;
+  }
+}

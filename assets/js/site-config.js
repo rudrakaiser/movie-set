@@ -1,17 +1,12 @@
-
-/*
-  SITE CONFIGURATION
-  Update these values before publishing.
-*/
 window.MOVIE_SET_CONFIG = {
   telegramUrl: "https://t.me/+42o--efXKqs3NGE1",
-
-  // Optional Google Analytics 4 Measurement ID, e.g. G-XXXXXXXXXX.
-  // Leave blank until you create a GA4 property and configure consent/privacy notices.
+  
+  //PROMO URL
+  promoUrl: "https://www.profitableratecpmnetwork.com/k68fnue91?key=d80635dfdf3d00ca95b19ea4efd9a39c",
+  
   googleAnalyticsId: ""
 };
 
-// Load Google Analytics only after a valid Measurement ID is configured.
 (() => {
   const id = window.MOVIE_SET_CONFIG.googleAnalyticsId;
   if (!/^G-[A-Z0-9]+$/i.test(id || "")) return;
