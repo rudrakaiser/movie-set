@@ -23,14 +23,14 @@ const movies = [
     year: "2026",
     genre: "Action | Crime | Drama",
     poster: "/assets/images/dc 2026.jpg",
-    driveUrl: "https://drive.google.com/file/d/YOUR_FILE_ID/view"
+    driveUrl: "https://drive.google.com/file/d/1-fy5HBTmei_aBPaZqj6C69lq6fiTP1Hh/view?usp=drive_link"
   },
   {
     title: "I'm Game Dual Audio [Hindi ORG & Malayalam]",
     year: "2026",
     genre: "Action | Crime | Drama",
     poster: "/assets/images/i am game 2026.jpg",
-    driveUrl: "https://drive.google.com/file/d/YOUR_FILE_ID/view"
+    driveUrl: "https://drive.google.com/file/d/1PgHZiBm7tf5qPtOSPrR4lIB7oI7EmoEX/view?usp=drive_link"
   },
   {
     title: "Campus Diaries : Season 1 [Hindi]",

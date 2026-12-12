@@ -1,10 +1,10 @@
-\
+
 /*
   SITE CONFIGURATION
   Update these values before publishing.
 */
 window.MOVIE_SET_CONFIG = {
-  telegramUrl: "https://t.me/YOUR_CHANNEL",
+  telegramUrl: "https://t.me/+42o--efXKqs3NGE1",
 
   // Optional Google Analytics 4 Measurement ID, e.g. G-XXXXXXXXXX.
   // Leave blank until you create a GA4 property and configure consent/privacy notices.
