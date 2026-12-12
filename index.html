@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Browse the Movie Set collection, discover movie titles and visit their linked source pages.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Movie Set">
+  <meta property="og:title" content="Movie Set | Download & Watch">
+  <meta property="og:description" content="Browse the Movie Set movie collection.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/social-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Movie Set — Movie Collection">
+  <meta name="twitter:description" content="Browse the Movie Set movie collection.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.com/assets/images/social-preview.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Movie Set",
+    "url": "https://YOUR-DOMAIN.com/"
+  }
+  </script>
+  <title>Movie Set | Download & Watch</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/movies.js" defer></script>
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Movie Set home">
+      <span class="brand-mark" aria-hidden="true">@</span>
+      <span>Movie <strong>Set</strong></span>
+    </a>
+    <a class="header-link" href="#movies">Explore movies <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="telegram-wrap container" aria-label="Telegram channel">
+      <a class="telegram-banner" href="https://t.me/+42o--efXKqs3NGE1" target="_blank" rel="noopener noreferrer">
+        <span class="telegram-icon" aria-hidden="true">➤</span>
+        <span class="telegram-copy">
+          <strong>Join our Telegram channel</strong>
+          <small>Get updates when new movies are added.</small>
+        </span>
+        <span class="telegram-cta">Join channel <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+
+    <section class="hero container">
+      <p class="eyebrow">YOUR MOVIE COLLECTION</p>
+      <h1>Download your <span>movie.</span></h1>
+      <p class="hero-description">Browse the collection and discover something worth watching.</p>
+    </section>
+
+    <!-- Optional ad placement: add your approved ad-network code here.
+         Keep ads clearly distinguishable from movie download links. -->
+    <section class="ad-slot container" id="ad-top" aria-label="Advertisement">
+      <span>Advertisement</span>
+      <!-- Insert your ad provider's approved ad-unit snippet here after approval. -->
+    </section>
+
+    <section class="movies-section container" id="movies">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Latest movies</h2>
+        </div>
+        <span class="movie-count" id="movie-count">0 movies</span>
+      </div>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="movie-search">Search movies</label>
+        <span aria-hidden="true">⌕</span>
+        <input id="movie-search" type="search" placeholder="Search by movie title..." autocomplete="off">
+      </div>
+
+      <div class="movie-grid" id="movie-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No movies found. Try another title.</p>
+    </section>
+
+    <!-- Optional second ad placement. Insert approved ad code here if needed. -->
+    <section class="ad-slot container" id="ad-bottom" aria-label="Advertisement">
+      <span>Advertisement</span>
+      <!-- Insert a separate approved ad-unit snippet here if your provider permits it. -->
+    </section>
+
+    <section class="telegram-wrap container telegram-bottom" aria-label="Join Telegram">
+      <a class="telegram-banner" href="https://t.me/+42o--efXKqs3NGE1" target="_blank" rel="noopener noreferrer">
+        <span class="telegram-icon" aria-hidden="true">➤</span>
+        <span class="telegram-copy">
+          <strong>Movie Update এবং আপনার পছন্দের যেকোনো movie download এর link পেতে</strong>
+          <small>Join the Movie Set Telegram channel.</small>
+        </span>
+        <span class="telegram-cta">Join now <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">M</span><span>movie <strong>set</strong></span></a>
+      <p>© <span id="current-year"></span> Movie Set. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
